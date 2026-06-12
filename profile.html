@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>User information | BridgeXI</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/png">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+<body>
+    <div>
+        <h1 id = "header">Bridge<strong>XI</strong></h1>
+        <button><a href = 'https://www.google.com'>EXPLORE</a></button>
+        <button><a href = '/logout'>LOGOUT</a></button>
+        <button><a href = '/dashboard'>DASHBOARD</a></button>
+
+    </div>
+     
+    <h1>USERNAME: {{session ['username']}}</h1>
+    <h1>E-mail ID: {{session ['email']}}</h1>
+    <p></p>
+    
+</body>
+</html>
